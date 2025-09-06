@@ -1,0 +1,1 @@
+document.getElementById('root').innerHTML = '<div style="padding:16px;font:14px system-ui">Gorilla Servis 03 CRM – build OK<br/>Teď nahraj kompleтní UI (r12). API je opravenе a готове.</div>';
